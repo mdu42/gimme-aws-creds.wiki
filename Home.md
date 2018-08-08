@@ -1,13 +1,13 @@
 Original project : [https://github.com/Nike-Inc/gimme-aws-creds](https://github.com/Nike-Inc/gimme-aws-creds)
 
 ### On going expirimental dev branches:
-- **u2f **: add support for u2f factor
-- **hubspoke **: ass support for hub&spoke scheme.
+- **u2f**: add support for u2f factor
+- **hubspoke**: ass support for hub&spoke scheme.
        only support OKTA-to-OKTA hub&spoke scheme.
        only IdP initiated flow supported
        app_url must be valued to the application url that point to the hub endpoint
        app_relay_state must be valued with the AWS app url link in the hub
-- **EA **: is a merged branch that contains all current dev features in a "stable" state
+- **EA**: is a merged branch that contains all current dev features in a "stable" state
 
 ### General notes
 PRs will be requested to original project when devs are considered ready.
