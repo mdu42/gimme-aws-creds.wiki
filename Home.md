@@ -2,7 +2,7 @@ Original project : [https://github.com/Nike-Inc/gimme-aws-creds](https://github.
 
 ### On going expirimental dev branches:
 - **u2f**: add support for u2f factor
-- **hubspoke**: ass support for hub&spoke scheme.
+- **hubspoke**: add support for hub&spoke scheme.
        only support OKTA-to-OKTA hub&spoke scheme.
        only IdP initiated flow supported
        app_url must be valued to the application url that point to the hub endpoint
